@@ -1,0 +1,75 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humans of Our Campus</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f9f6f0;
+      color: #111111;
+      font-family: 'Lora', Georgia, serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    main {
+      max-width: 820px;
+      width: 100%;
+    }
+
+    blockquote {
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      font-weight: 600;
+      font-style: italic;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    p {
+      font-size: clamp(1rem, 2.2vw, 1.45rem);
+      font-weight: 600;
+      font-style: italic;
+      line-height: 1.45;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 1.25rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      opacity: 0.55;
+      font-style: normal;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <blockquote>
+      "A place becomes a home when it gives you room to grow and be yourself."
+    </blockquote>
+    <p>
+      A true sense of belonging comes from feeling accepted and free to grow.
+    </p>
+  </main>
+  <footer>humansofourcampus</footer>
+</body>
+</html>
